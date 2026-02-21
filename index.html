@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Threat Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>Cyber Panel</h2>
+            <ul>
+                <li>🏠 Dashboard</li>
+                <li>🌍 Live Map</li>
+                <li>📊 Analytics</li>
+                <li>🚨 Alerts</li>
+                <li>⚙ Settings</li>
+            </ul>
+        </aside>
+
+        <!-- MAIN AREA -->
+        <div class="main-area">
+
+            <header>
+                <h1>🌍 Real-Time Cyber Threat Dashboard</h1>
+            </header>
+
+            <!-- ALERT -->
+            <div id="alertBox" class="alert">
+                🚨 HIGH CYBER ATTACK DETECTED!
+            </div>
+
+            <!-- STATS -->
+            <section class="stats">
+                <div class="card red">
+                    <h3>Total Attacks</h3>
+                    <p id="totalAttacks">0</p>
+                </div>
+
+                <div class="card yellow">
+                    <h3>High Risk</h3>
+                    <p id="highRisk">0</p>
+                </div>
+
+                <div class="card blue">
+                    <h3>Active Threats</h3>
+                    <p id="activeThreats">0</p>
+                </div>
+            </section>
+
+            <!-- MAP + CHART -->
+            <section class="main-content">
+
+                <div class="map-container">
+                    <div id="map"></div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="attackChart"></canvas>
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
